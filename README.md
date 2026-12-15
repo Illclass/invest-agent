@@ -1,6 +1,14 @@
 # AI Startup Investment Evaluation Agent
 본 프로젝트는 General-purpose Humanoid Robotics 스타트업(Figure AI, Apptronik, 1X Technologies)에 대한 투자 가능성을 자동으로 평가하는 에이전트를 설계하고 구현한 실습 프로젝트입니다.
 
+> **이 저장소는 팀 프로젝트 원본([kyubin0973/invest-agent](https://github.com/kyubin0973/invest-agent))의 fork입니다.**
+> SKALA 팀 프로젝트 · 2026.09 ~ 2026.10 · 5인
+>
+> **내 역할 (강지훈): RAG 근거 문서 구성 · 기업 조사 · 결과 검증**
+> - 에이전트가 검색하는 근거 문서 풀 구성: 기업 자료 15개 + 공통 시장 보고서 7개(113쪽) 조사·선정
+> - 에이전트 평가 결과를 원문 근거와 대조해 검증 (기업 주장과 실제 성과, 데모와 상용 배치 구분 등)
+> - 에이전트 구현과 그래프 설계는 팀원이 맡았고, 자세한 분담은 아래 [Contributors](#contributors)에 있습니다.
+
 
 ## Overview
 - Objective : 휴머노이드 스타트업의 기술·제품 성숙도, 시장·고객 Traction, 경쟁 차별성, 제조·배치 확장성 등을 기준으로 투자 적합성 분석
